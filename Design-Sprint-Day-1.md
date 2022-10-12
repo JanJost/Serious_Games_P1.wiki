@@ -39,6 +39,13 @@ the Voting showed that the [understanding statistics cluster](https://github.com
 
 ## Long term goals
 
+Four Longterm Goals were identified and we decided on the third one of the list right below
+
+* Development of Patterns for Statistic Serious Games
+* Einen funktionierenden Prototyp des Lernspiels erstellen und   mit den Benutzern testen
+* The serious game for statistics gets used in the statistic class in many universities
+* The game is complete and ready to be played. It was successfully  tested by a group of users.
+
 ## Sprint questions
 
 ## Maping
