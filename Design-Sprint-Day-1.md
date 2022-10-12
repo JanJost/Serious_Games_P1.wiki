@@ -61,3 +61,6 @@ Four Longterm Goals were identified and we decided on the third one of the list 
 As the voting shows the most urgent challenges for the Longtermgoal are " Can we assure that everyone can play the game regarding different mechanical Skilllevels" and "Can we edit the game to fit many different statistic courses".
 
 ## Maping
+
+![IMG_4219](https://user-images.githubusercontent.com/38406598/195311056-9d7b3314-3f81-4c69-a4eb-3ebf3d207046.jpg)
+
