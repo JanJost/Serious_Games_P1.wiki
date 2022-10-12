@@ -64,4 +64,6 @@ As the voting shows the most urgent challenges for the Longtermgoal are " Can we
 
 ![IMG_4221](https://user-images.githubusercontent.com/38406598/195311205-457e6132-0923-4fc5-b019-c90b8dec002c.JPG)
 
+![Uploading 22C5365F-9F8E-4A74-9D91-DA9A5E409B95.jpeg…]()
 
+![F93E2D6D-FDD8-4037-9F30-9DDC755CF50E](https://user-images.githubusercontent.com/38406598/195317294-54f7f406-ac4c-4065-b21f-65396ce4b43d.jpeg)
