@@ -24,6 +24,10 @@ This cluster (left in the picture) is all about technological obstacles. To give
 
 This cluster (middle one in the picture) combines everything that helps the user understand the domain of statistics.
 
+### Motivating the player cluster
+
+the last cluster (on the right side of the picture) is about motivating the player.
+
 ![IMG_4219](https://user-images.githubusercontent.com/38406598/195304167-0ac718f4-0366-4eeb-8210-8721c0252803.jpg)
 
 
