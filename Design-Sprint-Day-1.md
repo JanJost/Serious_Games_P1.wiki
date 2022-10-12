@@ -14,6 +14,15 @@ The Question were written down on an Paper.
 
 ## Clustern der HMW-Notes
 
+Three clusters could be identified
+
+### The technological cluster
+
+This cluster (left in the picture) is all about technological obstacles. To give an example the given note in this cluster is about crossplatforming.
+
+![IMG_4219](https://user-images.githubusercontent.com/38406598/195304167-0ac718f4-0366-4eeb-8210-8721c0252803.jpg)
+
+
 ## HMW Notes Voting ca. 15 Min.
 
 ## Long term goals
