@@ -16,6 +16,11 @@ Visualisierung von Mengen
 
 ![image](https://user-images.githubusercontent.com/38406598/195320171-54875952-50c3-4f8a-a676-98b1fa6e02f4.png)
 
-## Art Museum & Heat Map Vote
+### Solution Sketch
 
-## Speed Critique
+After Voting we came up with the following sketches
+
+ 
+![IMG_4226](https://user-images.githubusercontent.com/38406598/195320522-e496faed-412a-4840-81b0-213aa3b141b1.JPG)
+
+![IMG_4227](https://user-images.githubusercontent.com/38406598/195320535-ff5ada38-d88e-48f0-a26c-20cd8a0daa71.JPG)
