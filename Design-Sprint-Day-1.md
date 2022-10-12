@@ -20,6 +20,10 @@ Three clusters could be identified
 
 This cluster (left in the picture) is all about technological obstacles. To give an example the given note in this cluster is about crossplatforming.
 
+### understanding statistic cluster
+
+This cluster (middle one in the picture) combines everything that helps the user understand the domain of statistics.
+
 ![IMG_4219](https://user-images.githubusercontent.com/38406598/195304167-0ac718f4-0366-4eeb-8210-8721c0252803.jpg)
 
 
