@@ -33,7 +33,7 @@ the last cluster (on the right side of the picture) is about motivating the play
 
 ## HMW Notes Voting
 
-the Voting showed that the understanding 
+the Voting showed that the [understanding statistics cluster](https://github.com/JanJost/Serious_Games_P1/wiki/Design-Sprint-Day-1#understanding-statistic-cluster) is the most important one so far.
 
 ![IMG_4220](https://user-images.githubusercontent.com/38406598/195307877-1d6201c4-51d9-4b63-b030-d1227b13374a.jpg)
 
