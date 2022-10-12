@@ -62,5 +62,6 @@ As the voting shows the most urgent challenges for the Longtermgoal are " Can we
 
 ## Maping
 
-![IMG_4219](https://user-images.githubusercontent.com/38406598/195311056-9d7b3314-3f81-4c69-a4eb-3ebf3d207046.jpg)
+![IMG_4221](https://user-images.githubusercontent.com/38406598/195311205-457e6132-0923-4fc5-b019-c90b8dec002c.JPG)
+
 
